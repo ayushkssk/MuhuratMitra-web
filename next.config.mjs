@@ -5,7 +5,10 @@ initOpenNextCloudflareForDev();
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactStrictMode: false,
+  reactStrictMode: true,
+  images: {
+    unoptimized: true,
+  },
   experimental: {
     agentFeedback: true,
   },
